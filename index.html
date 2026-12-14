@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scanpost: scan to email fix for copiers and printers</title>
+<meta name="description" content="Scanpost makes your copier's scan to email work again with Microsoft 365 and Gmail. Privacy policy and terms of use.">
+<link rel="icon" href="icon.png"><style>
+:root { --bg:#f3faf8; --card:#ffffff; --ink:#0b2a3a; --muted:#566b73; --line:#dcece8; --accent:#0a756e; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0b1b21; --card:#12272f; --ink:#e8f5f2; --muted:#9bb5b3; --line:#21383f; --accent:#3be3b4; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font: 16px/1.65 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display:flex; align-items:center; gap:14px; margin-bottom:36px; }
+header img { width:44px; height:44px; }
+header a { color:var(--ink); text-decoration:none; font-weight:600; font-size:18px; }
+nav { margin-left:auto; display:flex; gap:20px; font-size:15px; }
+nav a { color:var(--muted); text-decoration:none; font-weight:400; font-size:15px; } nav a:hover, nav a[aria-current] { color:var(--accent); }
+h1 { font: 600 34px/1.2 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; margin:0 0 6px; letter-spacing:-0.01em; }
+.updated { color:var(--muted); margin:0 0 28px; font-size:14px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:36px 40px; }
+h2 { font-size:19px; margin:30px 0 8px; } h2:first-child { margin-top:0; }
+p, li { color:var(--ink); } ul { padding-left:22px; } li { margin:4px 0; }
+a { color:var(--accent); } strong { font-weight:600; }
+.lead { font-size:18px; }
+.home .lead { color:var(--muted); margin:0 0 28px; }
+.cards { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.cards a { display:block; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px;
+  color:var(--ink); text-decoration:none; } .cards a:hover { border-color:var(--accent); }
+.cards strong { font-size:17px; } .cards span { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+.small { color:var(--muted); font-size:13px; margin-top:28px; }
+footer { color:var(--muted); font-size:13px; margin-top:36px; }
+@media (max-width: 560px) { article { padding:24px 20px; } nav { display:none; } .cards { grid-template-columns:1fr; } }
+</style></head>
+<body><main class="home">
+<header><img src="icon.png" alt=""><a href="./">Scanpost</a><nav><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav></header>
+<h1>Scanpost</h1>
+<p class="lead">Makes your copier's scan to email work again with Microsoft 365, Outlook.com and Gmail, using secure modern sign-in. It runs on one PC in your office.</p>
+<div class="cards">
+<a href="privacy/"><strong>Privacy policy</strong><span>Your scans go from your PC to your own email account. We never see them.</span></a>
+<a href="terms/"><strong>Terms of use</strong><span>The short, plain rules for using Scanpost.</span></a>
+</div>
+<footer>Scanpost is an independent app made by PaperKite. It is not affiliated with, endorsed by or sponsored by Microsoft, Google or any copier or printer manufacturer. Microsoft 365, Outlook and Gmail are trademarks of their owners, used only to describe the services Scanpost works with.</footer>
+</main></body></html>

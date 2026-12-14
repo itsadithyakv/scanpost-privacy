@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Scanpost</title>
+<meta name="description" content="Scanpost's privacy policy: Scanpost runs on your PC, sends scans only through your own email account, and we collect nothing.">
+<link rel="icon" href="../icon.png"><style>
+:root { --bg:#f3faf8; --card:#ffffff; --ink:#0b2a3a; --muted:#566b73; --line:#dcece8; --accent:#0a756e; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0b1b21; --card:#12272f; --ink:#e8f5f2; --muted:#9bb5b3; --line:#21383f; --accent:#3be3b4; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font: 16px/1.65 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display:flex; align-items:center; gap:14px; margin-bottom:36px; }
+header img { width:44px; height:44px; }
+header a { color:var(--ink); text-decoration:none; font-weight:600; font-size:18px; }
+nav { margin-left:auto; display:flex; gap:20px; font-size:15px; }
+nav a { color:var(--muted); text-decoration:none; font-weight:400; font-size:15px; } nav a:hover, nav a[aria-current] { color:var(--accent); }
+h1 { font: 600 34px/1.2 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; margin:0 0 6px; letter-spacing:-0.01em; }
+.updated { color:var(--muted); margin:0 0 28px; font-size:14px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:36px 40px; }
+h2 { font-size:19px; margin:30px 0 8px; } h2:first-child { margin-top:0; }
+p, li { color:var(--ink); } ul { padding-left:22px; } li { margin:4px 0; }
+a { color:var(--accent); } strong { font-weight:600; }
+.lead { font-size:18px; }
+.home .lead { color:var(--muted); margin:0 0 28px; }
+.cards { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.cards a { display:block; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px;
+  color:var(--ink); text-decoration:none; } .cards a:hover { border-color:var(--accent); }
+.cards strong { font-size:17px; } .cards span { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+.small { color:var(--muted); font-size:13px; margin-top:28px; }
+footer { color:var(--muted); font-size:13px; margin-top:36px; }
+@media (max-width: 560px) { article { padding:24px 20px; } nav { display:none; } .cards { grid-template-columns:1fr; } }
+</style></head>
+<body><main class="">
+<header><img src="../icon.png" alt=""><a href="../">Scanpost</a><nav><a href="../privacy/" aria-current="page">Privacy</a><a href="../terms/">Terms</a></nav></header>
+<h1>Scanpost privacy policy</h1>
+<p class="updated">Last updated: 14 December 2026</p>
+<article>
+<p class="lead">Scanpost ("Scanpost", "the app") is made by PaperKite ("we", "us"). In short: Scanpost runs on your PC and we collect nothing. Your scans travel from your copier to your PC, and from your PC straight to your own Microsoft or Google email account. They never pass through us, because we run no server.</p>
+
+<h2>What Scanpost does with your scans</h2>
+<p>Your copier or scanner sends each scan to the PC where Scanpost is installed, over your own office network. Scanpost accepts connections only from devices on that local network.</p>
+<p>Scanpost keeps the scan in its own app-data folder <strong>on your PC</strong> until it has been emailed, then deletes it. If a scan can't be delivered (for example because the internet is down), it stays on your PC until it is sent or until you choose to save or delete it.</p>
+<p>Scanpost then emails the scan to the addresses your copier asked for, plus any you have added in Scanpost's rules. The email is sent <strong>from your own email account</strong>, over an encrypted (HTTPS) connection, directly from your PC to Microsoft or Google. We are not part of that journey and cannot see it.</p>
+<p>If you use "Scan to folder", Scanpost reads new files in the folder you chose, emails them in the same way, and moves them into a "Sent" folder inside it. It does not look at any other folder.</p>
+
+<h2>Signing in to your email account</h2>
+<p>You sign in on Microsoft's or Google's own sign-in page, in your web browser. <strong>Scanpost never sees, asks for or stores your password.</strong></p>
+<p>After you sign in, Microsoft or Google gives Scanpost:</p>
+<ul>
+<li><strong>Permission to send email as you</strong>, and nothing more. Scanpost cannot read your inbox, your contacts, your calendar or your files.</li>
+<li><strong>Your name and email address</strong>, so that Scanpost can show you which account is connected.</li>
+</ul>
+<p>This permission is stored as a sign-in token <strong>only on your PC</strong>, encrypted with Windows' built-in data protection so that only your Windows account on that PC can use it. It is never sent to us. Removing the account in Scanpost deletes it. You can also withdraw the permission at any time from your Microsoft account (<a href="https://account.microsoft.com/privacy">account.microsoft.com</a>, or your organisation's administrator) or your Google account (<a href="https://myaccount.google.com/connections">myaccount.google.com</a>).</p>
+
+<h2>Google user data</h2>
+<p>If you connect a Gmail or Google Workspace account, Scanpost uses your Google data only to send the scans you ask it to send, and to show your email address inside the app. It does not store that data anywhere except on your PC, does not transfer it to us or to anyone else, does not use it for advertising, and no person at PaperKite can read it.</p>
+<p>Scanpost's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>What Scanpost keeps on your PC</h2>
+<ul>
+<li><strong>Your settings</strong>: the copiers you have allowed, your rules, watched folders and preferences.</li>
+<li><strong>An activity list</strong> of the most recent scans (up to 3,000): the time, the copier, who each scan was sent to, its subject and size, and whether it arrived. You can clear it at any time from the Activity screen.</li>
+<li><strong>Scans waiting to be sent</strong>, as described above.</li>
+<li><strong>A small technical log</strong> to help if something goes wrong.</li>
+</ul>
+<p>All of this stays in Scanpost's app-data folder on your PC and is never sent to us. Uninstalling Scanpost removes it.</p>
+
+<h2>What we collect</h2>
+<p><strong>Nothing.</strong> Scanpost has no Scanpost account, no analytics, no tracking, no advertising and no telemetry. We run no server that receives anything from the app. We never see your scans, who you send them to, your email address, or how you use the app.</p>
+
+<h2>When Scanpost connects to the internet</h2>
+<ul>
+<li><strong>Microsoft or Google, to sign in and to send your scans.</strong> This is between your PC and the email service you chose. Their handling of your email is covered by their own privacy policies and your agreement with them.</li>
+<li><strong>Microsoft Store.</strong> When you buy or restore Scanpost Pro or Scanpost Business, when Scanpost checks that your purchase is still valid, or when you choose to rate the app, it uses the Microsoft Store system built into Windows. That exchange is between your PC and Microsoft; we receive only the usual sales reports and reviews Microsoft gives every Store publisher, which do not identify you unless you write a public review.</li>
+<li><strong>Windows crash reports.</strong> If Scanpost ever crashes and you have allowed Windows to send diagnostic data, Windows (not Scanpost) may send Microsoft a technical crash report, which Microsoft makes available to app publishers. We use these only to find and fix crashes. You control this in Windows Settings › Privacy &amp; security › Diagnostics &amp; feedback.</li>
+</ul>
+<p>Scanpost makes no other connections.</p>
+
+<h2>Other people's information in your scans</h2>
+<p>Your scans may contain information about your customers, patients or staff. You remain responsible for that information. Scanpost only moves each scan from your copier to the email addresses you or your copier chose, using your own email account, and does not copy it anywhere else.</p>
+
+<h2>Children</h2>
+<p>Scanpost is an office tool and is not directed at children. We collect no information from anyone, including children.</p>
+
+<h2>Your rights</h2>
+<p>Because we hold no personal data about you, there is nothing for us to access, correct or delete. Everything Scanpost keeps is on your PC, under your control.</p>
+
+<h2>Changes</h2>
+<p>If this policy ever changes, the new version will be posted at this address with a new date. Any change that would collect data would require your clear consent first, and none is planned.</p>
+
+<h2>Contact</h2>
+<p>Questions? Contact PaperKite at: <a href="mailto:adithyakrishnan.vinod@gmail.com">adithyakrishnan.vinod@gmail.com</a></p>
+
+<p class="small">Scanpost is an independent app made by PaperKite. It is not affiliated with, endorsed by or sponsored by Microsoft, Google or any copier or printer manufacturer. Microsoft 365, Outlook and Gmail are trademarks of their owners, used only to describe the services Scanpost works with.</p>
+</article>
+<footer><a href="../">← Scanpost</a> · <a href="../terms/">Terms of use</a></footer>
+</main></body></html>
