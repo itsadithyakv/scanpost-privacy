@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Approval · Scanpost</title>
+<meta name="description" content="Shown to a Microsoft 365 administrator after approving Scanpost.">
+<link rel="icon" href="../icon.png"><style>
+:root { --bg:#f3f8fc; --card:#ffffff; --ink:#0c2d48; --muted:#55697a; --line:#d9e6f0; --accent:#035e93; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0b1722; --card:#122331; --ink:#e8f2f9; --muted:#9db2c2; --line:#213647; --accent:#5cc6fa; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink);
+  font: 16px/1.65 "Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+header { display:flex; align-items:center; gap:14px; margin-bottom:36px; }
+header img { width:44px; height:44px; }
+header a { color:var(--ink); text-decoration:none; font-weight:600; font-size:18px; }
+nav { margin-left:auto; display:flex; gap:20px; font-size:15px; }
+nav a { color:var(--muted); text-decoration:none; font-weight:400; font-size:15px; } nav a:hover, nav a[aria-current] { color:var(--accent); }
+h1 { font: 600 34px/1.2 "Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; margin:0 0 6px; letter-spacing:-0.01em; }
+.updated { color:var(--muted); margin:0 0 28px; font-size:14px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:36px 40px; }
+h2 { font-size:19px; margin:30px 0 8px; } h2:first-child { margin-top:0; }
+p, li { color:var(--ink); } ul { padding-left:22px; } li { margin:4px 0; }
+a { color:var(--accent); } strong { font-weight:600; }
+.lead { font-size:18px; }
+.home .lead { color:var(--muted); margin:0 0 28px; }
+.cards { margin-top:20px; display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.cards a { display:block; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px;
+  color:var(--ink); text-decoration:none; } .cards a:hover { border-color:var(--accent); }
+.cards strong { font-size:17px; } .cards span { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+.small { color:var(--muted); font-size:13px; margin-top:28px; }
+footer { color:var(--muted); font-size:13px; margin-top:36px; }
+@media (max-width: 560px) { article { padding:24px 20px; } nav { display:none; } .cards { margin-top:20px; grid-template-columns:1fr; } }
+</style></head>
+<body><main class="">
+<header><img src="../icon.png" alt=""><a href="../">Scanpost</a><nav><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></nav></header>
+<article>
+<div id="yes"><h1>Scanpost is approved</h1>
+<p class="lead">People in your organisation can now sign in to Scanpost with their work account. You can close this page.</p>
+<p>Scanpost can only send email as the person who signs in. It can't read anyone's email. You can withdraw the approval at any time in the Microsoft Entra admin center, under Enterprise applications.</p></div>
+<div id="no" hidden><h1>Scanpost wasn't approved</h1>
+<p class="lead">Nothing was changed. To try again, open the approval link once more and sign in with an administrator account.</p></div>
+<div id="other" hidden><h1>Approving Scanpost</h1>
+<p class="lead">Microsoft shows this page after an administrator has answered an approval request. If someone asked you to approve Scanpost, open the link they sent you.</p></div>
+</article>
+<footer>Scanpost is an independent app made by PaperKite. It is not affiliated with, endorsed by or sponsored by Microsoft, Google or any copier or printer manufacturer. Microsoft 365, Outlook and Gmail are trademarks of their owners, used only to describe the services Scanpost works with.</footer>
+<script>
+  const answer = new URLSearchParams(location.search);
+  const show = answer.has("error") ? "no" : (answer.get("admin_consent") || "").toLowerCase() === "true" ? "yes" : "other";
+  for (const id of ["yes", "no", "other"]) document.getElementById(id).hidden = id !== show;
+  history.replaceState(null, "", location.pathname);
+</script>
+</main></body></html>
