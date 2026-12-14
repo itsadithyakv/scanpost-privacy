@@ -3,9 +3,9 @@
 <title>Scanpost: scan to email fix for copiers and printers</title>
 <meta name="description" content="Scanpost makes your copier's scan to email work again with Microsoft 365 and Gmail. Privacy policy and terms of use.">
 <link rel="icon" href="icon.png"><style>
-:root { --bg:#f3faf8; --card:#ffffff; --ink:#0b2a3a; --muted:#566b73; --line:#dcece8; --accent:#0a756e; }
+:root { --bg:#f3f8fc; --card:#ffffff; --ink:#0c2d48; --muted:#55697a; --line:#d9e6f0; --accent:#035e93; }
 @media (prefers-color-scheme: dark) {
-  :root { --bg:#0b1b21; --card:#12272f; --ink:#e8f5f2; --muted:#9bb5b3; --line:#21383f; --accent:#3be3b4; }
+  :root { --bg:#0b1722; --card:#122331; --ink:#e8f2f9; --muted:#9db2c2; --line:#213647; --accent:#5cc6fa; }
 }
 * { box-sizing: border-box; }
 body { margin:0; background:var(--bg); color:var(--ink);
@@ -24,18 +24,30 @@ p, li { color:var(--ink); } ul { padding-left:22px; } li { margin:4px 0; }
 a { color:var(--accent); } strong { font-weight:600; }
 .lead { font-size:18px; }
 .home .lead { color:var(--muted); margin:0 0 28px; }
-.cards { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.cards { margin-top:20px; display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
 .cards a { display:block; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px;
   color:var(--ink); text-decoration:none; } .cards a:hover { border-color:var(--accent); }
 .cards strong { font-size:17px; } .cards span { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
 .small { color:var(--muted); font-size:13px; margin-top:28px; }
 footer { color:var(--muted); font-size:13px; margin-top:36px; }
-@media (max-width: 560px) { article { padding:24px 20px; } nav { display:none; } .cards { grid-template-columns:1fr; } }
+@media (max-width: 560px) { article { padding:24px 20px; } nav { display:none; } .cards { margin-top:20px; grid-template-columns:1fr; } }
 </style></head>
 <body><main class="home">
 <header><img src="icon.png" alt=""><a href="./">Scanpost</a><nav><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav></header>
 <h1>Scanpost</h1>
 <p class="lead">Makes your copier's scan to email work again with Microsoft 365, Outlook.com and Gmail, using secure modern sign-in. It runs on one PC in your office.</p>
+<article>
+<h2>What Scanpost does</h2>
+<p>Many copiers and printers can no longer email their scans, because email services have stopped accepting the old way of signing in. Scanpost is a Windows app that fixes this without a new copier.</p>
+<ol>
+<li>You scan a page at the copier and choose who to email it to, as you always have.</li>
+<li>The copier hands the scan to Scanpost on a PC in your office.</li>
+<li>Scanpost emails it from your own Microsoft or Google account.</li>
+</ol>
+<p>If the internet is down, the scan waits on your PC and is sent when the connection is back.</p>
+<h2>Why Scanpost asks to connect to your Google or Microsoft account</h2>
+<p>Scanpost asks for two things: your name and email address, to show which account is connected, and permission to <strong>send email on your behalf</strong>, to deliver your scans. It can't read, change or delete your email, and it never sees your password. The <a href="privacy/">privacy policy</a> has the details.</p>
+</article>
 <div class="cards">
 <a href="privacy/"><strong>Privacy policy</strong><span>Your scans go from your PC to your own email account. We never see them.</span></a>
 <a href="terms/"><strong>Terms of use</strong><span>The short, plain rules for using Scanpost.</span></a>
